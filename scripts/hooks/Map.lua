@@ -1,4 +1,5 @@
----@class Map: Map
+-- Removed unnecessary inheritance.
+---@class Map
 local Map, super = HookSystem.hookScript(Map)
 
 function Map:onEnter()

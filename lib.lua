@@ -1,3 +1,5 @@
+-- Cleaned up & fixed a pair of bugs - Decrypt
+-- I dont want to add myself to authors, because all I did is fix 1 crash and 1 bug, wich is pretty much nothing.
 SERIOUS_LIB = {}
 local lib = SERIOUS_LIB
 

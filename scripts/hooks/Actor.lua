@@ -1,10 +1,12 @@
----@class Actor : Actor
+-- Removed unnecessary inheritance.
+---@class Actor
 local Actor, super = HookSystem.hookScript(Actor)
 
 function Actor:init()
     super.init(self)
     self.serious_path = "serious"
-
+    -- Re-added battlepath variable, because it was missing for a strange reason.
+    self.serious_battle_path = "battle_serious"
     self.serious_sprites = false
 end
 -- Moved it to onSpriteInit() because it saved self.og_default before self.default was set for some reason.

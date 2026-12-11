@@ -1,4 +1,5 @@
----@class PartyBattler : PartyBattler
+-- Removed unnecessary inheritance.
+---@class PartyBattler
 local PartyBattler, super = HookSystem.hookScript(PartyBattler)
 
 
